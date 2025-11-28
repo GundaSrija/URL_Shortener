@@ -1,0 +1,7 @@
+# After docker-compose up --build
+docker-compose exec web bash
+python - <<'PY'
+from app import db
+db.create_all()
+print('DB tables created')
+PY
