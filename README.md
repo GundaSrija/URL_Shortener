@@ -28,5 +28,5 @@ Scalable URL shortener built with Flask, PostgreSQL, and Redis. Features include
 - Run multiple web instances behind a load balancer (ELB/ALB).
 - Use SQS for analytics aggregation in high-traffic setups.
 
-## Tech stack
+## Tech stack:
 - Flask, SQLAlchemy, PostgreSQL, Redis, Docker, Gunicorn
