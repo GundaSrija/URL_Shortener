@@ -1,4 +1,4 @@
-# URL Shortener (TinyURL-like)
+# URL Shortener (TinyURL-like):
 
 ## Overview
 Scalable URL shortener built with Flask, PostgreSQL, and Redis. Features include:
